@@ -1,0 +1,24 @@
+# Supabase Edge Functions configuration for SS AUTO SPARES
+# All functions validate JWTs and server-side roles explicitly inside their handlers
+# via supabaseAdmin.auth.getUser(jwt) and public.profiles/public.employees checks.
+
+[functions.employee-login]
+verify_jwt = false
+
+[functions.admin-employees]
+verify_jwt = false
+
+[functions.attendance-action]
+verify_jwt = false
+
+[functions.admin-attendance]
+verify_jwt = false
+
+[functions.admin-holidays]
+verify_jwt = false
+
+[functions.attendance-reports]
+verify_jwt = false
+
+[functions.admin-late-approvals]
+verify_jwt = false
